@@ -24,9 +24,9 @@ import paramiko
 def connect_sftp_source():
 
     # connect paramiko to SFTP 93
-    source_username = "Lcca"
-    source_host = "172.30.178.94"
-    source_password = "!mbV0WUW"
+    source_username = ""
+    source_host = ""
+    source_password = ""
     sftp = None
     
     try:
@@ -47,11 +47,11 @@ def connect_sftp_source():
 #Connect to db
 def dbcon48():
     con = pyodbc.connect(
-        'DRIVER={SQL Server};'
-        'SERVER=10.30.160.48;'
-        'DATABASE=fmis_app;'
-        'UID=LiDAR;'
-        'PWD=LiDAR;'
+        'DRIVER={};'
+        'SERVER=;'
+        'DATABASE=;'
+        'UID=;'
+        'PWD=;'
         )
 
     cursor = con.cursor()
@@ -67,7 +67,7 @@ terra=importr('terra')
 tools=importr('tools')
 RODBC=importr('RODBC')
 
-local_file_maindir="D:/Apps/DFI/temp/"
+local_file_maindir=""
                  
 # Read file
 print(f"Reading LiDAR assessment database!")
