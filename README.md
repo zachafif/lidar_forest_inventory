@@ -71,16 +71,10 @@ python "Auto Plotlasmetric_v1.3.py"
 python auto_itd.py
 ```
 
-The modelling scripts are run interactively in R or RStudio, after you update the input CSV paths at the top of each file. To try the modelling approach without any data, run:
-
-```r
-source("caret_forest_modeling.R")
-```
-
 ## Author
 
 Zachary Afif
 
 ## AI Disclosure
 
-AI is used for generating the readme. None of the scripts are AI generated.
+AI is used for generating the readme. None of the scripts are AI generated except 'caret_modelling.R'.
